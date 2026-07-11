@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/a6681d08834a43e8a093c2049a459d71/artifacts
+end_time: 1783747156764
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: a6681d08834a43e8a093c2049a459d71
+run_name: legendary-shark-306
+run_uuid: a6681d08834a43e8a093c2049a459d71
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1783747156533
+status: 3
+tags: []
+user_id: Levovo_

@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Levovo_/Pictures/MLOPPS-Experiment-with-ML-Flow/mlruns/756238787274114310/8c7d86c3188a4ae38ff8148ebe4e89f4/artifacts
+end_time: 1783751790861
+entry_point_name: ''
+experiment_id: '756238787274114310'
+lifecycle_stage: active
+run_id: 8c7d86c3188a4ae38ff8148ebe4e89f4
+run_name: nebulous-horse-747
+run_uuid: 8c7d86c3188a4ae38ff8148ebe4e89f4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1783751776375
+status: 3
+tags: []
+user_id: Levovo_

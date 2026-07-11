@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/0/44d5e1a748654db4a387e310b0fbe7d1/artifacts
+deleted_time: 1783749837466
+end_time: 1783747829314
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 44d5e1a748654db4a387e310b0fbe7d1
+run_name: calm-vole-161
+run_uuid: 44d5e1a748654db4a387e310b0fbe7d1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1783747828591
+status: 4
+tags: []
+user_id: Levovo_

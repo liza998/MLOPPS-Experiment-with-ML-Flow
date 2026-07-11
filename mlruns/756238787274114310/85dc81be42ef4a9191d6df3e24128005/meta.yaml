@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Levovo_/Pictures/MLOPPS-Experiment-with-ML-Flow/mlruns/756238787274114310/85dc81be42ef4a9191d6df3e24128005/artifacts
+end_time: 1783750664796
+entry_point_name: ''
+experiment_id: '756238787274114310'
+lifecycle_stage: active
+run_id: 85dc81be42ef4a9191d6df3e24128005
+run_name: casual-bear-573
+run_uuid: 85dc81be42ef4a9191d6df3e24128005
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1783750663774
+status: 3
+tags: []
+user_id: Levovo_

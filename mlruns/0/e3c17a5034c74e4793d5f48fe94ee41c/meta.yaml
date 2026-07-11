@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/0/e3c17a5034c74e4793d5f48fe94ee41c/artifacts
+deleted_time: 1783749837459
+end_time: 1783748616552
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: e3c17a5034c74e4793d5f48fe94ee41c
+run_name: glamorous-shark-482
+run_uuid: e3c17a5034c74e4793d5f48fe94ee41c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1783748615942
+status: 4
+tags: []
+user_id: Levovo_

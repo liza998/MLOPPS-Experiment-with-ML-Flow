@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/e305af084748416991bc4a0ce8b54f59/artifacts
+end_time: 1783746627655
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: e305af084748416991bc4a0ce8b54f59
+run_name: luminous-bat-730
+run_uuid: e305af084748416991bc4a0ce8b54f59
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1783746627565
+status: 4
+tags: []
+user_id: Levovo_

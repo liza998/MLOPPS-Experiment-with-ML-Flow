@@ -1,0 +1,15 @@
+artifact_uri: mlflow-artifacts:/0/ddd830b2837146a4ba0204ef996cb96c/artifacts
+end_time: 1783746729552
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ddd830b2837146a4ba0204ef996cb96c
+run_name: adorable-shark-948
+run_uuid: ddd830b2837146a4ba0204ef996cb96c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1783746729277
+status: 3
+tags: []
+user_id: Levovo_

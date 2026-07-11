@@ -1,0 +1,400 @@
+MLflow Basics (Easy Language) – English & Bengali
+What is MLflow?
+English
+
+MLflow is an open-source platform that helps manage the complete Machine Learning (ML) lifecycle. It keeps track of experiments, saves models, records performance, and helps deploy models.
+
+In simple words:
+
+MLflow is like a digital notebook for Machine Learning. Every time you train a model, it automatically saves important information so you can compare different experiments later.
+
+বাংলা
+
+MLflow হলো একটি ওপেন-সোর্স প্ল্যাটফর্ম যা সম্পূর্ণ Machine Learning প্রজেক্ট পরিচালনা করতে সাহায্য করে। এটি experiment সংরক্ষণ করে, model save করে, performance রেকর্ড করে এবং model deploy করতে সাহায্য করে।
+
+সহজ ভাষায়,
+
+MLflow হলো Machine Learning-এর একটি ডিজিটাল ডায়েরি। যখনই আপনি একটি model train করেন, এটি সেই experiment-এর গুরুত্বপূর্ণ তথ্য সংরক্ষণ করে রাখে।
+
+Why is MLflow Needed?
+English
+
+When building machine learning models, we often train the model many times by changing different parameters. After several experiments, it becomes difficult to remember:
+
+Which model performed best?
+Which parameters were used?
+What was the accuracy?
+Which model should be deployed?
+
+MLflow solves all these problems automatically.
+
+বাংলা
+
+Machine Learning-এ আমরা একই model অনেকবার train করি এবং বিভিন্ন parameter পরিবর্তন করি। কিছুদিন পর মনে রাখা কঠিন হয়ে যায়—
+
+কোন model সবচেয়ে ভালো ছিল?
+কোন parameter ব্যবহার করা হয়েছিল?
+Accuracy কত ছিল?
+কোন model deployment-এর জন্য নির্বাচন করা উচিত?
+
+MLflow এই সব তথ্য স্বয়ংক্রিয়ভাবে সংরক্ষণ করে।
+
+Machine Learning Lifecycle
+English
+
+A typical Machine Learning project follows these steps:
+
+Collect Data
+Prepare Data
+Train Model
+Test Model
+Compare Results
+Save Model
+Deploy Model
+
+MLflow helps manage each of these stages.
+
+বাংলা
+
+একটি Machine Learning প্রজেক্ট সাধারণত নিচের ধাপগুলো অনুসরণ করে—
+
+Data সংগ্রহ
+Data প্রস্তুত করা
+Model Train করা
+Model Test করা
+Result তুলনা করা
+Model সংরক্ষণ করা
+Model Deploy করা
+
+MLflow এই পুরো প্রক্রিয়া পরিচালনা করতে সাহায্য করে।
+
+Main Components of MLflow
+
+MLflow has four main components.
+
+1. MLflow Tracking
+English
+
+Tracking is used to record every experiment.
+
+It stores:
+
+Parameters
+Metrics
+Models
+Artifacts
+Run information
+
+This allows us to compare different experiments easily.
+
+বাংলা
+
+Tracking-এর কাজ হলো প্রতিটি experiment-এর তথ্য সংরক্ষণ করা।
+
+এটি সংরক্ষণ করে—
+
+Parameter
+Metric
+Model
+Artifact
+Run-এর তথ্য
+
+এর ফলে বিভিন্ন experiment সহজে তুলনা করা যায়।
+
+2. MLflow Projects
+English
+
+Projects organize the complete machine learning project into a standard structure.
+
+It includes:
+
+Source code
+Required libraries
+Project configuration
+
+This makes it easy for others to run the same project.
+
+বাংলা
+
+Projects Machine Learning প্রজেক্টকে একটি নির্দিষ্ট কাঠামোর মধ্যে সাজিয়ে রাখে।
+
+এতে থাকে—
+
+Source Code
+প্রয়োজনীয় Library
+Project Configuration
+
+ফলে অন্য কেউ সহজেই একই project চালাতে পারে।
+
+3. MLflow Models
+English
+
+MLflow Models save trained models in a standard format.
+
+These models can later be loaded, shared, or deployed.
+
+বাংলা
+
+MLflow Models Train করা model সংরক্ষণ করে।
+
+পরে এই model পুনরায় ব্যবহার, অন্যকে দেওয়া বা Deploy করা যায়।
+
+4. Model Registry
+English
+
+The Model Registry stores different versions of models.
+
+For example:
+
+Version 1
+Version 2
+Version 3
+
+It helps teams manage production models.
+
+বাংলা
+
+Model Registry বিভিন্ন Version-এর Model সংরক্ষণ করে।
+
+যেমন—
+
+Version 1
+Version 2
+Version 3
+
+এটি Production Model পরিচালনা করতে সাহায্য করে।
+
+Important Terms in MLflow
+Experiment
+English
+
+An Experiment is a collection of multiple runs that belong to the same project.
+
+For example, if you are testing different Random Forest models, all of those runs belong to one experiment.
+
+বাংলা
+
+Experiment হলো একই Project-এর অনেকগুলো Run-এর সমষ্টি।
+
+যেমন Random Forest-এর বিভিন্ন configuration পরীক্ষা করলে সবগুলো Run একই Experiment-এর অন্তর্ভুক্ত হবে।
+
+Run
+English
+
+A Run is one execution of a machine learning experiment.
+
+Every time you train a model, a new run is created.
+
+বাংলা
+
+Run হলো Model একবার Train করার সম্পূর্ণ প্রক্রিয়া।
+
+প্রতিবার Model Train করলে একটি নতুন Run তৈরি হয়।
+
+Parameters
+English
+
+Parameters are the settings chosen before training a model.
+
+Examples include:
+
+Number of trees
+Maximum depth
+Learning rate
+Batch size
+
+Changing parameters changes the model's behavior.
+
+বাংলা
+
+Parameter হলো Model Train করার আগে নির্ধারণ করা বিভিন্ন মান।
+
+যেমন—
+
+Tree-এর সংখ্যা
+Maximum Depth
+Learning Rate
+Batch Size
+
+Parameter পরিবর্তন করলে Model-এর আচরণও পরিবর্তিত হয়।
+
+Metrics
+English
+
+Metrics measure how well a model performs.
+
+Common metrics include:
+
+Accuracy
+Precision
+Recall
+F1 Score
+Loss
+
+Metrics help compare different models.
+
+বাংলা
+
+Metric Model কত ভালো কাজ করছে তা পরিমাপ করে।
+
+উদাহরণ—
+
+Accuracy
+Precision
+Recall
+F1 Score
+Loss
+
+Metric ব্যবহার করে বিভিন্ন Model তুলনা করা হয়।
+
+Artifacts
+English
+
+Artifacts are files created during model training.
+
+Examples include:
+
+Confusion Matrix
+Images
+Graphs
+CSV files
+Saved models
+Reports
+
+Artifacts help document the experiment.
+
+বাংলা
+
+Artifact হলো Training চলাকালীন তৈরি হওয়া ফাইল।
+
+যেমন—
+
+Confusion Matrix
+ছবি
+Graph
+CSV File
+Saved Model
+Report
+
+Artifact ভবিষ্যতে Experiment বুঝতে সাহায্য করে।
+
+Tracking URI
+English
+
+Tracking URI tells MLflow where experiment data should be stored.
+
+It can point to:
+
+Local computer
+Remote server
+Cloud platform
+DagsHub
+বাংলা
+
+Tracking URI MLflow-কে জানায় Experiment-এর তথ্য কোথায় সংরক্ষণ করতে হবে।
+
+এটি হতে পারে—
+
+নিজের কম্পিউটার
+Remote Server
+Cloud
+DagsHub
+Local MLflow
+English
+
+In Local MLflow, all experiment information is stored on your own computer.
+
+It is mainly used for learning, practice, and personal projects.
+
+বাংলা
+
+Local MLflow-তে সমস্ত তথ্য নিজের কম্পিউটারে সংরক্ষণ হয়।
+
+এটি শেখার জন্য এবং ব্যক্তিগত Project-এর জন্য বেশি ব্যবহার করা হয়।
+
+Remote MLflow
+English
+
+In Remote MLflow, experiments are stored on another server.
+
+Many team members can access the same experiments.
+
+বাংলা
+
+Remote MLflow-তে Experiment অন্য একটি Server-এ সংরক্ষণ হয়।
+
+একাধিক Developer একই Experiment দেখতে পারে।
+
+DagsHub with MLflow
+English
+
+DagsHub is an online platform that provides Git repositories, data versioning, and MLflow experiment tracking.
+
+Instead of storing experiments only on your computer, DagsHub stores them online.
+
+This allows you to:
+
+Access experiments from anywhere
+Share experiments with teammates
+Keep backups online
+Collaborate on projects
+বাংলা
+
+DagsHub একটি Online Platform যেখানে Git Repository, Data Versioning এবং MLflow Tracking একসাথে পাওয়া যায়।
+
+Local Computer-এর পরিবর্তে Experiment Online-এ সংরক্ষণ হয়।
+
+এর সুবিধা—
+
+যেকোনো জায়গা থেকে Experiment দেখা যায়।
+Team-এর সবাই একই Experiment ব্যবহার করতে পারে।
+Online Backup থাকে।
+Collaboration সহজ হয়।
+Benefits of MLflow
+English
+
+MLflow provides many advantages:
+
+Organizes all experiments.
+Saves parameters automatically.
+Stores model performance.
+Keeps models safely.
+Makes comparing experiments easy.
+Helps reproduce previous results.
+Supports many machine learning libraries.
+Makes deployment easier.
+বাংলা
+
+MLflow-এর অনেক সুবিধা রয়েছে—
+
+সব Experiment সুন্দরভাবে সংরক্ষণ হয়।
+Parameter স্বয়ংক্রিয়ভাবে Save হয়।
+Accuracy ও অন্যান্য Metric সংরক্ষণ হয়।
+Model নিরাপদে রাখা যায়।
+বিভিন্ন Experiment সহজে তুলনা করা যায়।
+আগের Result পুনরায় তৈরি করা সহজ হয়।
+বিভিন্ন Machine Learning Library সমর্থন করে।
+Deployment সহজ হয়।
+Real-Life Example
+English
+
+Imagine you train a Random Forest model 20 different times by changing its settings. Without MLflow, you would need to manually write down the accuracy, parameters, and model details for each experiment.
+
+With MLflow, every run is automatically recorded. You can compare all 20 runs in one place and quickly identify the best-performing model.
+
+বাংলা
+
+ধরুন আপনি Random Forest Model ২০ বার Train করলেন এবং প্রতিবার Parameter পরিবর্তন করলেন।
+
+MLflow না থাকলে প্রতিবার Accuracy, Parameter এবং Model-এর তথ্য আলাদা করে লিখে রাখতে হবে।
+
+কিন্তু MLflow থাকলে প্রতিটি Run স্বয়ংক্রিয়ভাবে সংরক্ষণ হবে। পরে সবগুলো Run একসাথে দেখে সহজেই সবচেয়ে ভালো Model নির্বাচন করা যাবে।
+
+Summary
+English
+
+MLflow is a tool that helps data scientists and machine learning engineers manage the entire machine learning lifecycle. It tracks experiments, records parameters and metrics, saves models and artifacts, supports version control, and simplifies collaboration and deployment.
+
+বাংলা
+
+MLflow এমন একটি Tool যা সম্পূর্ণ Machine Learning Lifecycle পরিচালনা করতে সাহায্য করে। এটি Experiment Tracking, Parameter ও Metric সংরক্ষণ, Model Save, Version Management এবং Team Collaboration সহজ করে। তাই গবেষণা, শিক্ষালাভ এবং বাস্তব Machine Learning Project—সব ক্ষেত্রেই MLflow একটি অত্যন্ত গুরুত্বপূর্ণ প্ল্যাটফর্ম।

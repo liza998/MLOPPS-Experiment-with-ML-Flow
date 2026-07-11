@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/Levovo_/Pictures/MLOPPS-Experiment-with-ML-Flow/mlruns/756238787274114310/68eec19579f74770a698271b5feeafda/artifacts
+end_time: 1783750476836
+entry_point_name: ''
+experiment_id: '756238787274114310'
+lifecycle_stage: active
+run_id: 68eec19579f74770a698271b5feeafda
+run_name: angry-gnat-42
+run_uuid: 68eec19579f74770a698271b5feeafda
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1783750475910
+status: 3
+tags: []
+user_id: Levovo_

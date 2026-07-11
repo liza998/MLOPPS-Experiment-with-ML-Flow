@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/0/9dd0f1e469f942c2a6e10525b037e73b/artifacts
+deleted_time: 1783749846031
+end_time: 1783747746347
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 9dd0f1e469f942c2a6e10525b037e73b
+run_name: agreeable-cat-460
+run_uuid: 9dd0f1e469f942c2a6e10525b037e73b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1783747744553
+status: 4
+tags: []
+user_id: Levovo_

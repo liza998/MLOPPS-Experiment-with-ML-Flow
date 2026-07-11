@@ -1,0 +1,16 @@
+artifact_uri: mlflow-artifacts:/0/03472c6548ef48fda73ec0403c9066e8/artifacts
+deleted_time: 1783749837456
+end_time: 1783747796749
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: deleted
+run_id: 03472c6548ef48fda73ec0403c9066e8
+run_name: treasured-kite-524
+run_uuid: 03472c6548ef48fda73ec0403c9066e8
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1783747795905
+status: 4
+tags: []
+user_id: Levovo_
